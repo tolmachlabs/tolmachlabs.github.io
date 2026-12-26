@@ -1,0 +1,5 @@
+google.com, pub-7859403600122507, DIRECT, f08c47fec0942fa0
+googleadservices.com, pub-7859403600122507, RESELLER, f08c47fec0942fa0
+google.com, pub-7859403600122507, RESELLER, f08c47fec0942fa0
+app-ads-txt.com, pub-7859403600122507, RESELLER, f08c47fec0942fa0
+yandex.com, 105737706, DIRECT
